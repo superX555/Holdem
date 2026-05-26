@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F1BBE1CB-3819-44DA-B8DD-6F19E0D4B36D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Holdem</RootNamespace>
+    <AssemblyName>Holdem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>5</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Win32Resource>
+    </Win32Resource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Holdem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Holdem.Designer.cs">
+      <DependentUpon>Holdem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Holdem.resx">
+      <DependentUpon>Holdem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="back.png" />
+    <EmbeddedResource Include="Image1.png" />
+    <EmbeddedResource Include="pic1.png" />
+    <EmbeddedResource Include="pic10.png" />
+    <EmbeddedResource Include="pic11.png" />
+    <EmbeddedResource Include="pic12.png" />
+    <EmbeddedResource Include="pic13.png" />
+    <EmbeddedResource Include="pic14.png" />
+    <EmbeddedResource Include="pic15.png" />
+    <EmbeddedResource Include="pic16.png" />
+    <EmbeddedResource Include="pic17.png" />
+    <EmbeddedResource Include="pic18.png" />
+    <EmbeddedResource Include="pic19.png" />
+    <EmbeddedResource Include="pic2.png" />
+    <EmbeddedResource Include="pic20.png" />
+    <EmbeddedResource Include="pic21.png" />
+    <EmbeddedResource Include="pic22.png" />
+    <EmbeddedResource Include="pic23.png" />
+    <EmbeddedResource Include="pic24.png" />
+    <EmbeddedResource Include="pic25.png" />
+    <EmbeddedResource Include="pic26.png" />
+    <EmbeddedResource Include="pic27.png" />
+    <EmbeddedResource Include="pic28.png" />
+    <EmbeddedResource Include="pic29.png" />
+    <EmbeddedResource Include="pic3.png" />
+    <EmbeddedResource Include="pic30.png" />
+    <EmbeddedResource Include="pic31.png" />
+    <EmbeddedResource Include="pic32.png" />
+    <EmbeddedResource Include="pic33.png" />
+    <EmbeddedResource Include="pic34.png" />
+    <EmbeddedResource Include="pic35.png" />
+    <EmbeddedResource Include="pic36.png" />
+    <EmbeddedResource Include="pic37.png" />
+    <EmbeddedResource Include="pic38.png" />
+    <EmbeddedResource Include="pic39.png" />
+    <EmbeddedResource Include="pic4.png" />
+    <EmbeddedResource Include="pic40.png" />
+    <EmbeddedResource Include="pic41.png" />
+    <EmbeddedResource Include="pic42.png" />
+    <EmbeddedResource Include="pic43.png" />
+    <EmbeddedResource Include="pic44.png" />
+    <EmbeddedResource Include="pic45.png" />
+    <EmbeddedResource Include="pic46.png" />
+    <EmbeddedResource Include="pic47.png" />
+    <EmbeddedResource Include="pic48.png" />
+    <EmbeddedResource Include="pic49.png" />
+    <EmbeddedResource Include="pic5.png" />
+    <EmbeddedResource Include="pic50.png" />
+    <EmbeddedResource Include="pic51.png" />
+    <EmbeddedResource Include="pic52.png" />
+    <EmbeddedResource Include="pic6.png" />
+    <EmbeddedResource Include="pic7.png" />
+    <EmbeddedResource Include="pic8.png" />
+    <EmbeddedResource Include="pic9.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
