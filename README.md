@@ -50,3 +50,6 @@
 ## 📂 檔案結構與核心代碼說明
 
 核心邏輯皆封裝於 `frmPoker.cs` 中：
+
+<img width="1359" height="676" alt="image" src="https://github.com/user-attachments/assets/86717bc9-3da8-4de7-bf6f-60d8705a6224" />
+
